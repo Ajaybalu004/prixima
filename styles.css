@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Barlow, sans-serif;
+    color: brown;
+    font-size: 1.6rem;
+    font-weight: 300;
+    line-height: 1.5;
+    letter-spacing: 0.1rem;
+}
+
+:root{
+    --bs--primaryColor:rgb(255, 77, 41);
+        --secondaryColor: #666666;
+    --darkColor: #333333;
+    --lightColor: #ffffff;
+    --regularFont: 1.6rem;
+    --headingFont: 2.5rem;
+    --ffPrimary: "Barlow",  sans-serif;
+    --ffSecondary: "Barlow", sans-serif;
+}
