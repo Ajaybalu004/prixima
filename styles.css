@@ -11,8 +11,8 @@ html{
 }
 
 body{
-    font-family: Barlow, sans-serif;
-    color: brown;
+    font-family: "Barlow", sans-serif;
+    color: rgb(33, 37, 41);
     font-size: 1.6rem;
     font-weight: 300;
     line-height: 1.5;
@@ -20,12 +20,86 @@ body{
 }
 
 :root{
-    --bs--primaryColor:rgb(255, 77, 41);
-        --secondaryColor: #666666;
-    --darkColor: #333333;
-    --lightColor: #ffffff;
-    --regularFont: 1.6rem;
-    --headingFont: 2.5rem;
-    --ffPrimary: "Barlow",  sans-serif;
-    --ffSecondary: "Barlow", sans-serif;
+    --bs-primaryColor:#ff4d29;
+    --bs-secondaryColor: #666666;
+    --bs-darkColor: #333333;
+    --bs-lightColor: #ffffff;
+    --bs-regularFont: 1.6rem;
+    --bs-headingFont: 2.5rem;
+    --bs-ffPrimary: "Barlow",  sans-serif;
+    --bs-ffSecondary: "Barlow", sans-serif;
+}
+
+.Topnav{
+    background-color: var(--bs-primaryColor);
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    color: #ffffff;
+}
+
+.sociallinksBox a{
+    width: 28px;
+    height: 28px;
+    color: #ffffff;
+    border-radius: 100%;
+    background-color: #ffffff40;
+    display:inline-flex ;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.sociallinksBox a :hover{
+        width: 28px;
+    height: 28px;
+    color: var(--bs-primaryColor);
+    background-color: #ffffff;
+    border-radius: 100%;
+    display:inline-flex ;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.dots{
+    color: var(--bs-primaryColor);
+}
+
+.navbar { padding: 1.6rem 0; }
+
+/* .navbar-brand { color: var(--bs-darkColor); } */
+/* .navbar-brand .dots { color: var(--bs-primaryColor); } */
+
+.navbar .nav-link {
+  color: var(--bs-darkColor);
+  font-size: 1.7rem;
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover{
+  color: var(--bs-primaryColor);
+}
+
+/* .menulist ul {
+    color: var(--bs-darkColor);
+    font-size: 1.7rem;
+    font-weight: 500;
+    padding: 8px 0px;
+} */
+
+.btn-Contact{
+    background-color: var(--bs-primaryColor);
+    color: var(--bs-lightColor);
+    padding: 1.1rem 3.2rem;
+    border-radius: 0.4rem;
+    font-size: 1.7rem;
+    font-weight: 500;
+}
+
+.btn-Contact:hover {
+     background: #e63c18;
+  color: var(--bs-lightColor);
 }
