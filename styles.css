@@ -103,3 +103,64 @@ body{
      background: #e63c18;
   color: var(--bs-lightColor);
 }
+
+/* 1. photo */
+.herocomponent .carousel-item img {
+  height: 85vh;
+  min-height: 50rem;
+  object-fit: cover;
+}
+
+/* 2. dark layer */
+.herocomponent .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* 3. text */
+.herocomponent .hero-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  color: var(--bs-lightColor);
+}
+
+.herocomponent h6 {
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.herocomponent h1 {
+  font-size: 8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.1;
+  margin-bottom: 3rem;
+}
+
+.herocomponent .btn-ourwork {
+  padding: 1.1rem 3.2rem;
+  font-size: 1.7rem;
+  border-radius: 0.4rem;
+}
+
+
+/* round buttons */
+.herocomponent .carousel-control-prev,
+.herocomponent .carousel-control-next {
+  width: 75px;
+  height: 75px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  border: 0;
+  opacity: 1;
+  z-index: 2;
+}
+.herocomponent .carousel-control-prev { left: 8px; }
+.herocomponent .carousel-control-next { right: 8px; }
