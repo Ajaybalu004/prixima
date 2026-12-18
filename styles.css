@@ -279,3 +279,27 @@ p {
     font-weight: 400;
     line-height: 1.5;
 }
+
+.services .section-label {
+  display: block;
+  color: var(--bs-primaryColor);
+  font-size: 1.6rem;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.services .service-card {
+  background: #fff;
+  padding: 4rem 3rem;
+  box-shadow: 0 0 3rem rgba(0, 0, 0, 0.06);
+}
+
+.services .service-card img {
+  width: 11rem;
+  margin-bottom: 2rem;
+}
+
+.services .service-card h5 {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+}
