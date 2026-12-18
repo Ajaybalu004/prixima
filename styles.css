@@ -303,3 +303,58 @@ p {
   font-size: 2.2rem;
   margin-bottom: 1.5rem;
 }
+.projects .project-slide {
+  position: relative;
+}
+
+.projects .project-slide img {
+  width: 100%;
+  height: 62rem;
+  object-fit: cover;
+}
+
+/* dark gradient at the bottom */
+.projects .project-slide::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10, 40, 80, 0.85), transparent 50%);
+}
+
+.projects .project-caption {
+  position: absolute;
+  left: 9rem;
+  bottom: 4rem;
+  z-index: 1;
+  color: #fff;
+}
+
+.projects .project-caption h3 {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+/* the little orange line before "Website Design" */
+.projects .project-caption p {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  font-size: 1.8rem;
+  margin: 0;
+}
+.projects .project-caption p::before {
+  content: "";
+  width: 4rem;
+  height: 0.3rem;
+  background: var(--bs-primaryColor);
+}
+
+/* dots */
+.projects .swiper {
+  padding-bottom: 5rem;
+}
+.projects .swiper-pagination-bullet-active {
+  background: var(--bs-primaryColor);
+}
