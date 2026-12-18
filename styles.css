@@ -527,3 +527,80 @@ p {
   font-size: 2.2rem;
   margin-bottom: 1.5rem;
 }
+
+.site-footer {
+  background-image:
+    linear-gradient(rgba(13, 38, 66, 0.9), rgba(13, 38, 66, 0.9)),
+    url(./assets/images/bg_banner1.jpg);
+  background-size: cover;
+  background-position: center;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.site-footer .footer-top {
+  padding: 10rem 0 6rem;
+}
+
+.site-footer .footer-logo {
+  display: inline-block;
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 1.5rem;
+}
+.site-footer .footer-logo span {
+  color: var(--bs-primaryColor);
+}
+
+.site-footer p {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* round social icons */
+.site-footer .footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 3rem 0;
+}
+.site-footer .footer-social a {
+  width: 6.2rem;
+  height: 6.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-size: 1.8rem;
+  transition: background 0.3s, color 0.3s;
+}
+.site-footer .footer-social a:hover {
+  background: #fff;
+  color: var(--bs-primaryColor);
+}
+
+.site-footer .footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+}
+.site-footer .footer-links a {
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* bottom bar */
+.site-footer .footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 3rem 0;
+}
+.site-footer .footer-bottom p {
+  margin: 0;
+}
+.site-footer .footer-bottom .distributed {
+  color: rgba(255, 255, 255, 0.35);
+}
