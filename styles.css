@@ -410,3 +410,119 @@ p {
 }
 
 .team h5 { margin-bottom: 0.5rem; }
+
+.testimonial {
+  background-image:
+    linear-gradient(rgba(13, 38, 66, 0.85), rgba(13, 38, 66, 0.85)),
+    url(./assets/images/bg_banner1.jpg);
+  background-size: cover;
+  background-position: center;
+  padding: 10rem 0 6rem;
+}
+
+.testimonial .testi-avatar {
+  width: 10rem;
+  height: 10rem;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1.5rem;
+}
+
+.testimonial h5 {
+  color: #fff;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.testimonial .testi-role {
+  color: var(--bs-primaryColor);
+  font-size: 1.5rem;
+}
+
+/* text with the big faint quote mark behind it */
+.testimonial .testi-text {
+  position: relative;
+  color: #fff;
+  font-size: 2.4rem;
+  line-height: 1.9;
+  margin: 2rem 0;
+}
+.testimonial .testi-text::before {
+  content: "\201C";
+  position: absolute;
+  top: -4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 15rem;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.15);
+  z-index: -1;
+}
+
+.testimonial .testi-stars {
+  color: var(--bs-primaryColor);
+  font-size: 1.8rem;
+  margin-bottom: 4rem;
+}
+
+/* round dots */
+.testimonial .testi-dots {
+  bottom: 0;
+  margin: 0;
+}
+.testimonial .testi-dots button {
+  width: 1.2rem;
+  height: 1.2rem;
+  border: 0;
+  border-radius: 50%;
+  background: #ddd;
+  opacity: 1;
+}
+.testimonial .testi-dots button.active {
+  background: var(--bs-primaryColor);
+}
+
+.blog .blog-card {
+  background: #fff;
+  box-shadow: 0 0 3rem rgba(0, 0, 0, 0.06);
+}
+
+.blog .blog-img {
+  position: relative;
+}
+
+.blog .blog-img img {
+  width: 100%;
+  height: 34rem;
+  object-fit: cover;
+}
+
+/* orange pill on the image */
+.blog .badge-cat {
+  position: absolute;
+  top: 2.5rem;
+  left: 2.5rem;
+  padding: 0.6rem 1.5rem;
+  border-radius: 5rem;
+  background: var(--bs-primaryColor);
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.blog .blog-body {
+  padding: 4rem;
+}
+
+.blog .blog-date {
+  display: inline-block;
+  color: var(--bs-primaryColor);
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.blog .blog-body h5 {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+}
