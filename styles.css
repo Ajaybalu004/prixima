@@ -213,11 +213,11 @@ p {
 .herocomponent .carousel-control-prev { left: 8px; }
 .herocomponent .carousel-control-next { right: 8px; }
 
-.about img{
+.abouthero img{
   vertical-align: middle;
 }
 
-.about p{ 
+.abouthero p{ 
     font-family: "Barlow",  sans-serif;
     color:var(--bs-darkColor);
     line-height: 1;
@@ -227,31 +227,55 @@ p {
     margin-bottom: 1rem;
 }
 
-.about h5{ 
+.abouthero h5{ 
   font-family: "Barlow",  sans-serif;
   color:var(--bs-darkColor);
   line-height: 1;
   font-size: 2rem;
   font-weight: 700;
   margin-top: 0.5rem;
-  margin-left: 1rem;
+  /* margin-left: 0.5rem; */
 }
 
-.milestone{
+.Milestone{
   background-image: linear-gradient(90deg,var(--bs-primaryColor),transparent 100%),url(./assets/images/bg_banner1.jpg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   vertical-align: middle;
-  height: 40vh;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
 }
 
-.milestone h1{
+.Milestone, .container{
+  width: 100%;
+}
+.Milestone h1{
    font-family: "Barlow",  sans-serif;
-    color: var(--bs-darkColor);
+    color: var(--bs-lightColor);
     font-size: 5rem;
     font-weight: 800;
     line-height: 1;
     /* margin-bottom: .5rem; */
+}
 
+.Milestone .col{
+   font-family: "Barlow",  sans-serif;
+    color: var(--bs-lightColor);
+    /* font-size: 5rem; */
+    font-weight: 800;
+    line-height: 1;
+    /* margin-bottom: .5rem; */
+    /* margin-top: 10rem; */
+    vertical-align: middle;
+}
+
+
+.Milestone p {
+    font-family: "Barlow",  sans-serif;
+    color: var(--bs-lightColor);
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1.5;
 }
